@@ -1,6 +1,6 @@
 <h1 align="left">About Me</h1>
 
-<p align="left">Sou estagiário na área de Consultoria na Oracle, atuando no desenvolvimento de projetos internos com foco em soluções de Inteligência Artificial aplicadas a desafios reais de negócio. Minha atuação envolve tecnologias como Generative AI, Large Language Models (LLMs), AI Agents, integrações e Cloud Computing, buscando conectar inovação tecnológica às necessidades empresariais.</p>
+<p align="left">I am an intern in Oracle Consulting, working on internal projects focused on Artificial Intelligence solutions for real business challenges. My work involves technologies such as Generative AI, Large Language Models (LLMs), AI Agents, integrations, and Cloud Computing, helping connect technological innovation with business needs.</p>
 
 <h2 align="left">Technologies &amp; Tools</h2>
 
