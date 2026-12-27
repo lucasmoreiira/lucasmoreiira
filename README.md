@@ -28,11 +28,6 @@
 <h2 align="left">Socials</h2>
 
 <p align="left">
-  <a href="mailto:olucasmorearaa@gmail.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/main/src/assets/icons/social/gmail/default.svg" width="40" height="40" alt="Send me an email">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/lucasmoreirasilvaa/" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/main/src/assets/icons/social/linkedin/default.svg" width="40" height="40" alt="LinkedIn profile">
-  </a>
+  <a href="mailto:olucasmorearaa@gmail.com"><img src="https://img.shields.io/badge/Email-c9363e?style=flat-square" alt="Email tag"></a>
+  <a href="https://www.linkedin.com/in/lucasmoreirasilvaa/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-c9363e?style=flat-square" alt="LinkedIn tag"></a>
 </p>
