@@ -23,8 +23,6 @@
   </tr>
 </table>
 
-<p align="center"><strong>Generative AI · LLMs · AI Agents · Agentic AI · MCP · REST API</strong></p>
-
 <h2 align="left">Socials</h2>
 
 <p align="left">
