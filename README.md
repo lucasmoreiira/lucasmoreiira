@@ -11,7 +11,6 @@
     <td align="center"><img src="https://raw.githubusercontent.com/lucasmoreiira/portifolio-ti/main/assets/company-oracle.png" width="40" height="40" alt="Oracle logo"><br><sub>OCI</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=azure" width="40" height="40" alt="Microsoft Azure logo"><br><sub>Microsoft Azure</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="Amazon Web Services logo"><br><sub>AWS</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/lucasmoreiira/portifolio-ti/main/assets/company-oracle.png" width="40" height="40" alt="Oracle logo"><br><sub>Oracle Database</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/lucasmoreiira/portifolio-ti/main/assets/company-oracle.png" width="40" height="40" alt="Oracle logo"><br><sub>Autonomous AI Database</sub></td>
