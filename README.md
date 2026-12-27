@@ -8,13 +8,13 @@
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python logo"><br><sub>Python</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="Java logo"><br><sub>Java</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/oracle/C74634" width="40" height="40" alt="Oracle logo"><br><sub>OCI</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lucasmoreiira/portifolio-ti/main/assets/company-oracle.png" width="40" height="40" alt="Oracle logo"><br><sub>OCI</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=azure" width="40" height="40" alt="Microsoft Azure logo"><br><sub>Microsoft Azure</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="Amazon Web Services logo"><br><sub>AWS</sub></td>
-    <td align="center"><img src="https://cdn.simpleicons.org/oracle/C74634" width="40" height="40" alt="Oracle logo"><br><sub>Oracle Database</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lucasmoreiira/portifolio-ti/main/assets/company-oracle.png" width="40" height="40" alt="Oracle logo"><br><sub>Oracle Database</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://cdn.simpleicons.org/oracle/C74634" width="40" height="40" alt="Oracle logo"><br><sub>Autonomous AI Database</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/lucasmoreiira/portifolio-ti/main/assets/company-oracle.png" width="40" height="40" alt="Oracle logo"><br><sub>Autonomous AI Database</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB logo"><br><sub>MongoDB</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker logo"><br><sub>Docker</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git logo"><br><sub>Git</sub></td>
